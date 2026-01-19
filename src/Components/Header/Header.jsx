@@ -3,7 +3,7 @@ import logo from "../../assets/logo.jpg";
 import Search from "../Search/Search";
 import { FaRegHeart } from "react-icons/fa";
 import { BsCart2 } from "react-icons/bs";
-import { IoMenu } from "react-icons/io5";
+import { IoMenu, IoRocketOutline } from "react-icons/io5";
 import { IoMdArrowDown } from "react-icons/io";
 
 import { RiAddBoxFill, RiMenu2Line } from "react-icons/ri";
@@ -73,9 +73,10 @@ const Header = () => {
       </div>
 
       {/* 3rd section */}
-      <div>
+      <div className="flex items-center justify-between">
         {/* col1 */}
-        <div className="col1">
+
+        <div className="col1 ">
           <div className="drawer">
             <input id="my-drawer-1" type="checkbox" className="drawer-toggle" />
             <div className="drawer-content">
@@ -91,6 +92,8 @@ const Header = () => {
                 />
               </label>
             </div>
+
+            {/* drawer */}
             <div className="drawer-side">
               <label
                 htmlFor="my-drawer-1"
@@ -150,8 +153,45 @@ const Header = () => {
             </div>
           </div>
         </div>
-        <div className="col2"></div>
-        <div className="col3"></div>
+
+        {/* col2 */}
+        <div className="col2 flex-1 flex justify-center items-center gap-5">
+          <Link className="p-2 hover:text-[#FF5252] rounded-lg" to="/">
+            Home
+          </Link>
+          <Link className="p-2 hover:text-[#FF5252] rounded-lg" to="/fashion">
+            Fashion
+          </Link>
+          <Link
+            className="p-2 hover:text-[#FF5252] rounded-lg"
+            to="/electronics"
+          >
+            Electronics
+          </Link>
+          <Link className="p-2 hover:text-[#FF5252] rounded-lg" to="/bags">
+            Bags
+          </Link>
+          <Link className="p-2 hover:text-[#FF5252] rounded-lg" to="/footwear">
+            Footwear
+          </Link>
+          <Link className="p-2 hover:text-[#FF5252] rounded-lg" to="/groceries">
+            Groceries
+          </Link>
+          <Link className="p-2 hover:text-[#FF5252] rounded-lg" to="/beauty">
+            Beauty
+          </Link>
+          <Link className="p-2 hover:text-[#FF5252] rounded-lg" to="/jewellery">
+            Jewellery
+          </Link>
+        </div>
+
+        {/* col3 */}
+        <div className="col3">
+          <h1 className="flex items-center text-sm gap-2">
+            <IoRocketOutline size={15} />
+            Free International Delivery
+          </h1>
+        </div>
       </div>
     </div>
   );
